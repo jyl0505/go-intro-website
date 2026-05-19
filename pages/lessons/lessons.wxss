@@ -1,0 +1,123 @@
+.compact-hero {
+  min-height: 220rpx;
+}
+
+.lesson-list {
+  display: grid;
+  gap: 26rpx;
+  margin-top: 30rpx;
+}
+
+.lesson-card {
+  padding: 26rpx;
+  transition: background 0.2s ease;
+}
+
+.lesson-card.done {
+  background: #f0fff7;
+}
+
+.lesson-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.star-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64rpx;
+  height: 64rpx;
+  border: 3rpx solid #25352f;
+  border-radius: 50%;
+  background: #fff;
+  color: #9aa69f;
+  font-size: 42rpx;
+  font-weight: 900;
+}
+
+.star-button.active {
+  background: #ffcf5b;
+  color: #25352f;
+}
+
+.lesson-title {
+  margin-top: 18rpx;
+  font-size: 35rpx;
+  font-weight: 900;
+}
+
+.lesson-copy {
+  margin-top: 12rpx;
+  color: #52665d;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.example-board {
+  position: relative;
+  width: 100%;
+  height: 210rpx;
+  margin-top: 22rpx;
+  border: 4rpx solid #25352f;
+  border-radius: 18rpx;
+  background:
+    linear-gradient(#b98239 0 0) 25% 0 / 4rpx 100% no-repeat,
+    linear-gradient(#b98239 0 0) 50% 0 / 4rpx 100% no-repeat,
+    linear-gradient(#b98239 0 0) 75% 0 / 4rpx 100% no-repeat,
+    linear-gradient(90deg, #b98239 0 0) 0 33.3% / 100% 4rpx no-repeat,
+    linear-gradient(90deg, #b98239 0 0) 0 66.6% / 100% 4rpx no-repeat,
+    #f3bd63;
+}
+
+.point {
+  position: absolute;
+  width: 42rpx;
+  height: 42rpx;
+  border: 4rpx solid #25352f;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.point.black {
+  left: 50%;
+  top: 50%;
+  background: #25352f;
+}
+
+.point.white {
+  left: 75%;
+  top: 50%;
+  background: #fffdf6;
+}
+
+.point.liberty-a,
+.point.liberty-b,
+.point.liberty-c,
+.point.liberty-d {
+  width: 28rpx;
+  height: 28rpx;
+  border-color: #2e8c67;
+  background: #b8efd3;
+}
+
+.point.liberty-a {
+  left: 50%;
+  top: 33.3%;
+}
+
+.point.liberty-b {
+  left: 50%;
+  top: 66.6%;
+}
+
+.point.liberty-c {
+  left: 25%;
+  top: 50%;
+}
+
+.point.liberty-d {
+  left: 75%;
+  top: 50%;
+}

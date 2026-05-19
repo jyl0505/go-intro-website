@@ -1,0 +1,170 @@
+page {
+  min-height: 100%;
+  background: #fff8e7;
+  color: #273b34;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 30rpx;
+}
+
+view,
+text,
+button {
+  box-sizing: border-box;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  line-height: 1.2;
+}
+
+button::after {
+  border: 0;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 28rpx 28rpx 48rpx;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 36rpx 32rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #f9d56f 0%, #9edcc0 58%, #7bb7f0 100%);
+  color: #17382f;
+  box-shadow: 0 14rpx 30rpx rgba(60, 110, 94, 0.16);
+}
+
+.hero-title {
+  position: relative;
+  z-index: 1;
+  max-width: 470rpx;
+  font-size: 48rpx;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-subtitle {
+  position: relative;
+  z-index: 1;
+  max-width: 500rpx;
+  margin-top: 14rpx;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin: 36rpx 4rpx 18rpx;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.section-title::before {
+  width: 16rpx;
+  height: 34rpx;
+  border-radius: 999rpx;
+  background: #f7b94d;
+  content: "";
+}
+
+.card {
+  border: 4rpx solid #25352f;
+  border-radius: 18rpx;
+  background: #fffdf6;
+  box-shadow: 8rpx 8rpx 0 #25352f;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48rpx;
+  padding: 0 20rpx;
+  border: 3rpx solid #25352f;
+  border-radius: 999rpx;
+  background: #ffffff;
+  color: #25352f;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.primary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 86rpx;
+  padding: 0 28rpx;
+  border: 4rpx solid #25352f;
+  border-radius: 20rpx;
+  background: #ffcf5b;
+  color: #25352f;
+  font-size: 30rpx;
+  font-weight: 800;
+  box-shadow: 6rpx 6rpx 0 #25352f;
+}
+
+.secondary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 74rpx;
+  padding: 0 24rpx;
+  border: 3rpx solid #25352f;
+  border-radius: 18rpx;
+  background: #ffffff;
+  color: #25352f;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.muted {
+  color: #63756c;
+}
+
+.mini-board {
+  position: absolute;
+  right: -8rpx;
+  bottom: -12rpx;
+  width: 210rpx;
+  height: 210rpx;
+  border: 5rpx solid #25352f;
+  border-radius: 24rpx;
+  background:
+    linear-gradient(#c98f3f 0 0) 38rpx 0 / 4rpx 100% no-repeat,
+    linear-gradient(#c98f3f 0 0) 84rpx 0 / 4rpx 100% no-repeat,
+    linear-gradient(#c98f3f 0 0) 130rpx 0 / 4rpx 100% no-repeat,
+    linear-gradient(#c98f3f 0 0) 176rpx 0 / 4rpx 100% no-repeat,
+    linear-gradient(90deg, #c98f3f 0 0) 0 38rpx / 100% 4rpx no-repeat,
+    linear-gradient(90deg, #c98f3f 0 0) 0 84rpx / 100% 4rpx no-repeat,
+    linear-gradient(90deg, #c98f3f 0 0) 0 130rpx / 100% 4rpx no-repeat,
+    linear-gradient(90deg, #c98f3f 0 0) 0 176rpx / 100% 4rpx no-repeat,
+    #f3bd63;
+  transform: rotate(8deg);
+}
+
+.mini-stone {
+  position: absolute;
+  width: 34rpx;
+  height: 34rpx;
+  border: 4rpx solid #25352f;
+  border-radius: 50%;
+}
+
+.mini-stone.black {
+  left: 66rpx;
+  top: 66rpx;
+  background: #25352f;
+}
+
+.mini-stone.white {
+  right: 28rpx;
+  bottom: 66rpx;
+  background: #fffdf6;
+}

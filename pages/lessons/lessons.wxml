@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="hero compact-hero">
+    <view class="hero-title">5 分钟认识围棋</view>
+    <view class="hero-subtitle">每张卡只讲一个小知识，读完就点亮星星。</view>
+    <view class="mini-board">
+      <view class="mini-stone black"></view>
+      <view class="mini-stone white"></view>
+    </view>
+  </view>
+
+  <view class="lesson-list">
+    <view wx:for="{{lessons}}" wx:key="id" class="lesson-card card {{item.done ? 'done' : ''}}">
+      <view class="lesson-top">
+        <text class="pill">{{item.badge}}</text>
+        <button class="star-button {{item.done ? 'active' : ''}}" data-id="{{item.id}}" bindtap="toggleDone">
+          {{item.done ? "★" : "☆"}}
+        </button>
+      </view>
+      <view class="lesson-title">{{item.title}}</view>
+      <view class="lesson-copy">{{item.copy}}</view>
+      <view class="example-board {{item.kind}}">
+        <block wx:for="{{item.points}}" wx:key="*this">
+          <view class="point {{item}}"></view>
+        </block>
+      </view>
+    </view>
+  </view>
+</view>

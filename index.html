@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="围棋入门知识网站：用互动棋盘、基础课程和小测验学习交叉点、气、吃子和落子规则。">
+    <title>围棋入门知识</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="围棋入门知识首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>围棋入门知识</span>
+      </a>
+      <nav class="nav" aria-label="主要导航">
+        <a href="#lessons">知识</a>
+        <a href="#board">棋盘</a>
+        <a href="#quiz">闯关</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">从第一颗棋子开始</p>
+          <h1 id="hero-title">像玩游戏一样学会围棋基础</h1>
+          <p class="hero-text">认识棋盘、交叉点、气和吃子规则。每一节都配有可操作的小练习，适合零基础学习者快速建立直觉。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#lessons">开始学习</a>
+            <a class="button secondary" href="#quiz">去闯关</a>
+          </div>
+        </div>
+        <div class="hero-board" aria-label="围棋示意棋盘">
+          <div class="demo-board" aria-hidden="true">
+            <span class="stone black s1"></span>
+            <span class="stone white s2"></span>
+            <span class="stone black s3"></span>
+            <span class="stone white s4"></span>
+            <span class="stone liberty l1"></span>
+            <span class="stone liberty l2"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="学习路线">
+        <div>
+          <strong>4</strong>
+          <span>个核心概念</span>
+        </div>
+        <div>
+          <strong>5x5</strong>
+          <span>入门棋盘演示</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>道即时测验</span>
+        </div>
+      </section>
+
+      <section class="section" id="lessons" aria-labelledby="lessons-title">
+        <div class="section-heading">
+          <p class="eyebrow">基础知识</p>
+          <h2 id="lessons-title">先记住这四件事</h2>
+        </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <span class="tag">棋盘</span>
+            <h3>棋子下在交叉点</h3>
+            <p>围棋不是下在格子里，而是下在线和线相交的点上。真正的棋盘通常是 19 路，入门可以先用小棋盘理解规则。</p>
+          </article>
+          <article class="lesson-card">
+            <span class="tag">轮流</span>
+            <h3>黑棋先行，白棋后走</h3>
+            <p>双方一人一步，每次只能放一颗棋子。棋子落下后一般不能移动，所以每一步都在改变局面。</p>
+          </article>
+          <article class="lesson-card">
+            <span class="tag">气</span>
+            <h3>上下左右的空点叫气</h3>
+            <p>棋子旁边直接相邻的空交叉点就是气。气越多，棋子越安全；只剩一口气时就要小心被吃。</p>
+          </article>
+          <article class="lesson-card">
+            <span class="tag">吃子</span>
+            <h3>没有气的棋子会被提走</h3>
+            <p>当一颗棋子或一串棋子的所有气都被对方占住，它们就会被从棋盘上拿走，这就是吃子。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section board-section" id="board" aria-labelledby="board-title">
+        <div class="section-heading">
+          <p class="eyebrow">互动棋盘</p>
+          <h2 id="board-title">点一颗棋子，数一数它有几口气</h2>
+        </div>
+        <div class="board-layout">
+          <div class="interactive-board" id="go-board" role="grid" aria-label="5 路围棋互动棋盘"></div>
+          <aside class="board-panel" aria-live="polite">
+            <span class="tag">当前选择</span>
+            <h3 id="selected-title">黑棋有 2 口气</h3>
+            <p id="selected-copy">绿色圆点标出这颗棋子上下左右还没有被堵住的空交叉点。</p>
+            <div class="legend" aria-label="图例">
+              <span><i class="legend-stone black"></i>黑棋</span>
+              <span><i class="legend-stone white"></i>白棋</span>
+              <span><i class="legend-stone liberty"></i>气</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="section-heading">
+          <p class="eyebrow">小小闯关</p>
+          <h2 id="quiz-title">三题检查一下</h2>
+        </div>
+        <div class="quiz-box">
+          <div class="quiz-progress" id="quiz-progress">第 1 / 3 题</div>
+          <h3 id="question-text">围棋的棋子应该下在哪里？</h3>
+          <div class="options" id="options"></div>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+          <button class="button primary quiz-next" id="next-question" type="button">下一题</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>围棋入门知识网站。先理解规则，再慢慢下出自己的第一盘棋。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

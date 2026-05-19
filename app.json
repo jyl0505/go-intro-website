@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/lessons/lessons",
+    "pages/board/board",
+    "pages/quiz/quiz"
+  ],
+  "window": {
+    "navigationBarTitleText": "围棋小课堂",
+    "navigationBarBackgroundColor": "#7cc7a8",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#fff8e7",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#63756c",
+    "selectedColor": "#2e8c67",
+    "backgroundColor": "#fffdf6",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/lessons/lessons",
+        "text": "知识"
+      },
+      {
+        "pagePath": "pages/board/board",
+        "text": "棋盘"
+      },
+      {
+        "pagePath": "pages/quiz/quiz",
+        "text": "闯关"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,47 @@
+<view class="page quiz-page">
+  <view class="hero quiz-hero">
+    <view class="hero-title">小小闯关</view>
+    <view class="hero-subtitle">答对 3 题就能拿到今日小棋手称号。</view>
+    <view class="mini-board">
+      <view class="mini-stone black"></view>
+      <view class="mini-stone white"></view>
+    </view>
+  </view>
+
+  <view class="score-card card">
+    <view>
+      <text class="score-label">当前得分</text>
+      <text class="score-number">{{score}} / {{questions.length}}</text>
+    </view>
+    <button class="secondary-button reset-button" bindtap="restart">重来</button>
+  </view>
+
+  <view wx:if="{{!finished}}" class="question-card card">
+    <text class="pill">第 {{currentIndex + 1}} 题</text>
+    <view class="question-title">{{current.question}}</view>
+    <view class="options">
+      <button
+        wx:for="{{current.options}}"
+        wx:key="text"
+        class="option-button {{answered && item.correct ? 'correct' : ''}} {{answered && selectedText === item.text && !item.correct ? 'wrong' : ''}}"
+        data-text="{{item.text}}"
+        bindtap="choose"
+      >
+        {{item.text}}
+      </button>
+    </view>
+    <view wx:if="{{answered}}" class="answer-box {{isCorrect ? 'correct' : 'wrong'}}">
+      {{feedback}}
+    </view>
+    <button wx:if="{{answered}}" class="primary-button next-button" bindtap="nextQuestion">
+      {{currentIndex === questions.length - 1 ? "看成绩" : "下一题"}}
+    </button>
+  </view>
+
+  <view wx:else class="result-card card">
+    <view class="medal">{{score === questions.length ? "金" : "星"}}</view>
+    <view class="result-title">{{resultTitle}}</view>
+    <view class="result-copy">{{resultCopy}}</view>
+    <button class="primary-button" bindtap="restart">再闯一次</button>
+  </view>
+</view>

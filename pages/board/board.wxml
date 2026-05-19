@@ -1,0 +1,48 @@
+<view class="page board-page">
+  <view class="hero board-hero">
+    <view class="hero-title">找一找气</view>
+    <view class="hero-subtitle">点一颗棋子，绿色小点就是它的气。被围住时，气会慢慢变少。</view>
+  </view>
+
+  <view class="section-title">练习棋盘</view>
+  <view class="board-wrap card">
+    <view class="go-board">
+      <block wx:for="{{cells}}" wx:key="key">
+        <button
+          class="board-cell {{item.stone}} {{item.selected ? 'selected' : ''}} {{item.liberty ? 'liberty' : ''}}"
+          style="left: {{item.left}}%; top: {{item.top}}%;"
+          data-row="{{item.row}}"
+          data-col="{{item.col}}"
+          bindtap="selectCell"
+          aria-label="{{item.label}}"
+        >
+          <view wx:if="{{item.stone}}" class="stone {{item.stone}}"></view>
+          <view wx:elif="{{item.liberty}}" class="liberty-dot"></view>
+        </button>
+      </block>
+    </view>
+  </view>
+
+  <view class="info-card card">
+    <view class="info-main">
+      <text class="info-title">{{selectedText}}</text>
+      <text class="info-copy">{{hintText}}</text>
+    </view>
+    <view class="liberty-count">
+      <text class="count-number">{{libertyCount}}</text>
+      <text class="count-label">口气</text>
+    </view>
+  </view>
+
+  <view class="section-title">小提醒</view>
+  <view class="rule-strip">
+    <view class="rule-item">
+      <text class="rule-dot black"></text>
+      <text>黑棋和白棋轮流下</text>
+    </view>
+    <view class="rule-item">
+      <text class="rule-dot green"></text>
+      <text>绿色点是上下左右的空点</text>
+    </view>
+  </view>
+</view>
