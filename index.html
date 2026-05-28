@@ -3,127 +3,159 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="围棋入门知识网站：用互动棋盘、基础课程和小测验学习交叉点、气、吃子和落子规则。">
-    <title>围棋入门知识</title>
+    <meta
+      name="description"
+      content="2026年书香燕京·阅见未来通读嘉年华活动说明，包含阅读闯关、诵读嘉年华、入口步骤和证书领取提醒。"
+    >
+    <title>书香燕京 · 阅见未来通读嘉年华</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="围棋入门知识首页">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>围棋入门知识</span>
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">阅</span>
+        <span>阅见未来</span>
       </a>
       <nav class="nav" aria-label="主要导航">
-        <a href="#lessons">知识</a>
-        <a href="#board">棋盘</a>
-        <a href="#quiz">闯关</a>
+        <a href="#guide">入口</a>
+        <a href="#reading">闯关</a>
+        <a href="#recital">诵读</a>
+        <a href="#certificate">证书</a>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">从第一颗棋子开始</p>
-          <h1 id="hero-title">像玩游戏一样学会围棋基础</h1>
-          <p class="hero-text">认识棋盘、交叉点、气和吃子规则。每一节都配有可操作的小练习，适合零基础学习者快速建立直觉。</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#lessons">开始学习</a>
-            <a class="button secondary" href="#quiz">去闯关</a>
+          <p class="eyebrow">2026.04.23 - 2026.08.31</p>
+          <h1 id="hero-title">书香燕京 · 阅见未来通读嘉年华</h1>
+          <p class="hero-text">
+            面向小学、初中、高中学生的暑期阅读与诵读活动。小学阶段可参与整本书阅读闯关，所有学段可参与朗读朗诵、趣味配音、传统吟诵与英文朗读。
+          </p>
+          <div class="hero-actions" aria-label="页面快捷入口">
+            <a class="button primary" href="#reading">查看阅读闯关</a>
+            <a class="button secondary" href="#recital">查看诵读嘉年华</a>
           </div>
         </div>
-        <div class="hero-board" aria-label="围棋示意棋盘">
-          <div class="demo-board" aria-hidden="true">
-            <span class="stone black s1"></span>
-            <span class="stone white s2"></span>
-            <span class="stone black s3"></span>
-            <span class="stone white s4"></span>
-            <span class="stone liberty l1"></span>
-            <span class="stone liberty l2"></span>
+        <aside class="hero-panel" aria-label="活动摘要">
+          <div class="date-card">
+            <span>活动时间</span>
+            <strong>4月23日 - 8月31日</strong>
           </div>
-        </div>
+          <div class="date-card accent">
+            <span>证书开放</span>
+            <strong>9月18日后</strong>
+          </div>
+          <p>从“京学通”小程序进入“阅见未来”，选择对应活动即可参与。</p>
+        </aside>
       </section>
 
-      <section class="stats" aria-label="学习路线">
-        <div>
-          <strong>4</strong>
-          <span>个核心概念</span>
-        </div>
-        <div>
-          <strong>5x5</strong>
-          <span>入门棋盘演示</span>
-        </div>
-        <div>
-          <strong>3</strong>
-          <span>道即时测验</span>
-        </div>
-      </section>
-
-      <section class="section" id="lessons" aria-labelledby="lessons-title">
+      <section class="section guide" id="guide" aria-labelledby="guide-title">
         <div class="section-heading">
-          <p class="eyebrow">基础知识</p>
-          <h2 id="lessons-title">先记住这四件事</h2>
+          <p class="eyebrow">小程序入口</p>
+          <h2 id="guide-title">从京学通进入“阅见未来”</h2>
         </div>
-        <div class="lesson-grid">
-          <article class="lesson-card">
-            <span class="tag">棋盘</span>
-            <h3>棋子下在交叉点</h3>
-            <p>围棋不是下在格子里，而是下在线和线相交的点上。真正的棋盘通常是 19 路，入门可以先用小棋盘理解规则。</p>
+        <div class="guide-grid">
+          <figure class="phone-shot">
+            <img src="assets/jingxuetong-home.jpg" alt="京学通小程序首页中阅见未来入口截图">
+            <figcaption>首页点击“阅见未来”入口</figcaption>
+          </figure>
+          <figure class="phone-shot">
+            <img src="assets/reading-future-page.jpg" alt="阅见未来活动页中整本书阅读闯关与诵读嘉年华入口截图">
+            <figcaption>活动页选择“整本书阅读闯关”或“诵读嘉年华”</figcaption>
+          </figure>
+          <ol class="steps">
+            <li>
+              <span>01</span>
+              打开“京学通”小程序，在首页找到“阅见未来”。
+            </li>
+            <li>
+              <span>02</span>
+              进入 2026 年活动时间线，点击对应活动卡片。
+            </li>
+            <li>
+              <span>03</span>
+              按年级、素材或图书选择任务，完成阅读、测评或作品提交。
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section split" id="reading" aria-labelledby="reading-title">
+        <div class="section-heading">
+          <p class="eyebrow">小学 1-6 年级</p>
+          <h2 id="reading-title">趣味阅读闯关</h2>
+        </div>
+        <div class="content-card warm">
+          <div>
+            <h3>围绕整本书阅读完成闯关</h3>
+            <p>
+              学生在完整阅读、深度理解的基础上，完成任意一本书的闯关测评。测评正确率达到 60% 及以上，即表示闯关成功。
+            </p>
+          </div>
+          <ul class="rule-list">
+            <li>每本图书每天有 3 次闯关测评机会。</li>
+            <li>任意一本书闯关成功，即可获得“阅读小达人”电子证书。</li>
+            <li>闯关成功后不可再次测评该书，但可在页面查看答案。</li>
+            <li>平台提供部分电子图书与导读视频，推荐优先阅读纸质书。</li>
+          </ul>
+        </div>
+        <div class="notice">
+          进入闯关活动界面后，请谨慎选择所在年级。若已完成或部分完成闯关后自行更改年级，更改前的答题记录及证书会清零。
+        </div>
+      </section>
+
+      <section class="section" id="recital" aria-labelledby="recital-title">
+        <div class="section-heading">
+          <p class="eyebrow">小学 · 初中 · 高中</p>
+          <h2 id="recital-title">诵读嘉年华</h2>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="activity-icon">朗</span>
+            <h3>朗读朗诵</h3>
+            <p>每个学段精选 30 篇书籍选段或解读内容。每人可录制 3 次，可重复同一素材，也可选择 3 个不同素材。</p>
+            <small>AI 从准确度、流利度、完整度、朗读技巧、情感表达等维度综合评定。</small>
           </article>
-          <article class="lesson-card">
-            <span class="tag">轮流</span>
-            <h3>黑棋先行，白棋后走</h3>
-            <p>双方一人一步，每次只能放一颗棋子。棋子落下后一般不能移动，所以每一步都在改变局面。</p>
+          <article class="activity-card">
+            <span class="activity-icon teal">配</span>
+            <h3>趣味配音</h3>
+            <p>围绕影视片段、亲子绘本等素材进行沉浸式角色配音，可单人参与，也可亲子或同学组队。</p>
+            <small>每人最多提交 3 个配音作品，录制时需同步视频画面完成录音。</small>
           </article>
-          <article class="lesson-card">
-            <span class="tag">气</span>
-            <h3>上下左右的空点叫气</h3>
-            <p>棋子旁边直接相邻的空交叉点就是气。气越多，棋子越安全；只剩一口气时就要小心被吃。</p>
+          <article class="activity-card">
+            <span class="activity-icon blue">吟</span>
+            <h3>传统吟诵</h3>
+            <p>以吟诵形式感受古典文学韵律之美，培养学生对中华优秀传统文化的认知与热爱。</p>
+            <small>自主选择吟诵素材，以音频形式提交，最多提交 3 个作品。</small>
           </article>
-          <article class="lesson-card">
-            <span class="tag">吃子</span>
-            <h3>没有气的棋子会被提走</h3>
-            <p>当一颗棋子或一串棋子的所有气都被对方占住，它们就会被从棋盘上拿走，这就是吃子。</p>
+          <article class="activity-card">
+            <span class="activity-icon gold">英</span>
+            <h3>英文朗读</h3>
+            <p>提升英语语言能力与跨文化交流素养，锻炼发音准确度、朗读流利度与文本理解能力。</p>
+            <small>注重发音标准与朗读流畅性，最多提交 3 个作品。</small>
           </article>
         </div>
       </section>
 
-      <section class="section board-section" id="board" aria-labelledby="board-title">
-        <div class="section-heading">
-          <p class="eyebrow">互动棋盘</p>
-          <h2 id="board-title">点一颗棋子，数一数它有几口气</h2>
+      <section class="section certificate" id="certificate" aria-labelledby="certificate-title">
+        <div>
+          <p class="eyebrow">证书领取</p>
+          <h2 id="certificate-title">电子证书 9 月 18 日后查看下载</h2>
+          <p>
+            参与诵读嘉年华的学生可获得参与证书；阅读闯关成功者可获得“阅读小达人”证书。证书均为电子证书，不提供纸质证书。
+          </p>
         </div>
-        <div class="board-layout">
-          <div class="interactive-board" id="go-board" role="grid" aria-label="5 路围棋互动棋盘"></div>
-          <aside class="board-panel" aria-live="polite">
-            <span class="tag">当前选择</span>
-            <h3 id="selected-title">黑棋有 2 口气</h3>
-            <p id="selected-copy">绿色圆点标出这颗棋子上下左右还没有被堵住的空交叉点。</p>
-            <div class="legend" aria-label="图例">
-              <span><i class="legend-stone black"></i>黑棋</span>
-              <span><i class="legend-stone white"></i>白棋</span>
-              <span><i class="legend-stone liberty"></i>气</span>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section class="section quiz-section" id="quiz" aria-labelledby="quiz-title">
-        <div class="section-heading">
-          <p class="eyebrow">小小闯关</p>
-          <h2 id="quiz-title">三题检查一下</h2>
-        </div>
-        <div class="quiz-box">
-          <div class="quiz-progress" id="quiz-progress">第 1 / 3 题</div>
-          <h3 id="question-text">围棋的棋子应该下在哪里？</h3>
-          <div class="options" id="options"></div>
-          <p class="feedback" id="feedback" aria-live="polite"></p>
-          <button class="button primary quiz-next" id="next-question" type="button">下一题</button>
+        <div class="certificate-path">
+          <span>京学通</span>
+          <span>阅见未来</span>
+          <span>我的证书</span>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <p>围棋入门知识网站。先理解规则，再慢慢下出自己的第一盘棋。</p>
+    <footer class="site-footer">
+      <p>资料整理自活动说明文档与京学通“阅见未来”页面截图。</p>
     </footer>
 
     <script src="script.js"></script>
